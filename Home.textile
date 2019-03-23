@@ -23,3 +23,25 @@ enable hooks
 
 go to branches and at the left side you can see builds
 
+***********************************************************
+
+https://puppet.com/docs/pdk/1.x/pdk_install.html#task-9072
+
+wget https://yum.puppet.com/puppet5/puppet5-release-el-7.noarch.rpm
+yum install pdk
+cd module
+pdk convert
+pdk validate
+pdk test unit
+pdk convert --noop
+
+cd modulename
+pdk new class entos_srinivas
+
+for i in `ls -l | awk 'NR > 1 { print $9 }' | grep entos`; do (cd "$i" && pdk convert);doneclear
+find -name '*.pp' -type f | xargs -n 1 -t puppet parser validate
+
+erb -x -T '-' templates/changedtemplate.erb | ruby -c
+
+
+puppet module list --modulepath /usr/share/flats/environments/development/modules/
