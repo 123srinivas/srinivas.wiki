@@ -45,3 +45,29 @@ erb -x -T '-' templates/changedtemplate.erb | ruby -c
 
 
 puppet module list --modulepath /usr/share/flats/environments/development/modules/
+==================================================================================
+
+
+create new repository in your project
+add user accounts  ( sdlc-admin.gen, dftjenkins )
+git clone https://srkondav@gitscm.cisco.com/scm/os/rhel-7-selfmg.git
+cd rhel-7-selgmg.git
+git checkout master
+git remote set-url origin https://srkondav@gitscm.cisco.com/scm/its-puppet/rhel-75-devmg-test.git
+git push -u origin master
+Onboard the module into codeon ---https://codeon.cisco.com/tools/git/existing/ui
+
+enable hooks --- Codeon Vault Pre Receive Hook, Verify Commiter
+rm -rf rhel-7.5-devmg 
+git clone https://srkondav@gitscm.cisco.com/scm/its-puppet/rhel-75-devmg-test.git
+
+cd rhel-7.5-devmg
+modify the files
+git add --all
+git commit -m  "Test"
+git push  failed
+
+enable hooks
+
+go to branches and at the left side you can see builds
+
