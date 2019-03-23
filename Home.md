@@ -3,7 +3,7 @@
 **Welcome to the srinivas wiki!
 
 
-Configure Git for the first time
+Configure Git for the first time\n
 git config --global user.name "Srinivas Kondaveeti"
 git config --global user.email "srkondav@cisco.com"
 Working with your repository
