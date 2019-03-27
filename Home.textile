@@ -2,26 +2,33 @@
 
 create new repository in your project
 add user accounts  ( sdlc-admin.gen, dftjenkins )
-git clone https://srkondav@gitscm.cisco.com/scm/os/rhel-7-selfmg.git
-cd rhel-7-selgmg.git
+git clone https://srkondav@gitscm.cisco.com/scm/os/<repository>
+
+git clone https://gitscm.cisco.com/projects/OS/repos/rhel-7_5-template/browse
+git clone https://gitscm.cisco.com/projects/OS/repos/rhel-7_6-template/browse
+
+
+cd rhel-7_5-template.git
 git checkout master
-git remote set-url origin https://srkondav@gitscm.cisco.com/scm/its-puppet/rhel-75-devmg-test.git
+git remote set-url origin https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
+
 git push -u origin master
 Onboard the module into codeon ---https://codeon.cisco.com/tools/git/existing/ui
 
 enable hooks --- Codeon Vault Pre Receive Hook, Verify Commiter
-rm -rf rhel-7.5-devmg 
-git clone https://srkondav@gitscm.cisco.com/scm/its-puppet/rhel-75-devmg-test.git
+rm -rf rhel-7_5-template
 
-cd rhel-7.5-devmg
+git clone https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
+
+cd rhel-75-prod
 modify the files
 git add --all
 git commit -m  "Test"
-git push 
-
-enable hooks
+git push -u origin master
 
 go to branches and at the left side you can see builds
+git remote set-url origin https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
+
 
 ***********************************************************
 
