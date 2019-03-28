@@ -4,9 +4,14 @@ create new repository in your project
 add user accounts  ( sdlc-admin.gen, dftjenkins )
 git clone https://srkondav@gitscm.cisco.com/scm/os/<repository>
 
-git clone https://gitscm.cisco.com/projects/OS/repos/rhel-7_5-template/browse
-git clone https://gitscm.cisco.com/projects/OS/repos/rhel-7_6-template/browse
 
+Base Repos
+ https://gitscm.cisco.com/projects/OS/repos/rhel-7_5-template/browse
+ https://gitscm.cisco.com/projects/OS/repos/rhel-7_6-template/browse
+
+
+git clone https://srkondav@gitscm.cisco.com/scm/os/rhel-7_5-template.git
+git clone https://srkondav@gitscm.cisco.com/scm/os/rhel-7_6-template.git
 
 cd rhel-7_5-template.git
 git checkout master
@@ -22,13 +27,29 @@ git clone https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
 
 cd rhel-75-prod
 modify the files
+
+------------------------------
+ config.sh 
+
+ ## Example:If ITS is using it then ##
+export TENANT_NAME='ITS'
+
+
+## Image Name to be published on the artifactory
+IMAGE_NAME="rhel-75-prod"
+-------------------------------- 
+cd packer
+ tempalte.jason
+  \"profile\": \"it-datacenter-prod  ----- profile name 
+------------------------------------  
 git add --all
 git commit -m  "Test"
 git push -u origin master
 
-go to branches and at the left side you can see builds
-git remote set-url origin https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
 
+go to branches and at the left side you can see builds
+*****************************************************
+*****************************************************
 
 ***********************************************************
 
