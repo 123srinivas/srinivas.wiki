@@ -37,6 +37,9 @@ export TENANT_NAME='ITS'
 
 ## Image Name to be published on the artifactory
 IMAGE_NAME="rhel-75-prod"
+
+export DISABLE_SERVERSPEC=1
+export DISABLE_IMAGEQA=1
 -------------------------------- 
 cd packer
  tempalte.jason
@@ -47,6 +50,7 @@ git commit -m  "Test"
 git push -u origin master
 
 
+ensure you disable the serverspec test cases by updating the parameter “export DISABLE_SERVERSPEC=1” in the config.sh as the ITS managed images are locked down for ssh key injection. Both the serverspec and Openstack image QA testing will not work on the ITS images due to this security restriction.
 go to branches and at the left side you can see builds
 *****************************************************
 *****************************************************
