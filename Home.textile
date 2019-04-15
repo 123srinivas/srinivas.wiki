@@ -52,6 +52,15 @@ git push -u origin master
 
 ensure you disable the serverspec test cases by updating the parameter “export DISABLE_SERVERSPEC=1” in the config.sh as the ITS managed images are locked down for ssh key injection. Both the serverspec and Openstack image QA testing will not work on the ITS images due to this security restriction.
 go to branches and at the left side you can see builds
+
+
+When you delete the repo and recreate the repo we don't need to re-add in the codeon since it is already onboarded.
+Make sure
+	
+Bitbucket Server Webhook to Jenkins
+	
+CodeOn Vault Pre Receive Hook
+Verify Committer
 *****************************************************
 *****************************************************
 
