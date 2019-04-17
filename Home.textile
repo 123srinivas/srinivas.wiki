@@ -64,7 +64,7 @@ Verify Committer
 
 
 Bitbucket Server Webhook to Jenkins
- Jenkisn URL :  https://ci8.cisco.com
+ Jenkisn URL :  https://ci8.cisco.com     ---- SSH
 
     Skip SSL Certificate Validation  ---CHECK
     Omit Branch Name  --CHECK
