@@ -61,6 +61,11 @@ Bitbucket Server Webhook to Jenkins
 	
 CodeOn Vault Pre Receive Hook
 Verify Committer
+
+ Jenkisn URL :  https://ci8.cisco.com
+
+    Skip SSL Certificate Validation  ---CHECK
+    Omit Branch Name  --CHECK
 *****************************************************
 *****************************************************
 
