@@ -13,3 +13,20 @@ ns-248.awsdns-31.com.
 
 SOA
 ns-1989.awsdns-56.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400
+=====================================
+
+2) Next make sure the Amazon network rules allow Echo Requests. Go to the Security Group for the EC2.
+
+right click, select inbound rules
+A: select Add Rule
+B: Select Custom ICMP Rule - IPv4
+C: Select Echo Request
+D: Select either Anywhere or My IP
+E: Select Save
+
+
+
+Type: All ICMP 
+Protocol: TCP
+Port range: 0 - 65535
+Source: Anywhere - 0.0.0.0/0
