@@ -18,7 +18,10 @@ git checkout master
 git remote set-url origin https://srkondav@gitscm.cisco.com/scm/itstemplates/rhel-75-prod.git
 
 git push -u origin master
+
 Onboard the module into codeon ---https://codeon.cisco.com/tools/git/existing/ui
+
+remove template repo from your local host and then git clone from your updated repo. 
 
 enable hooks --- Codeon Vault Pre Receive Hook, Verify Commiter
 rm -rf rhel-7_5-template
