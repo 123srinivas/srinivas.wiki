@@ -69,6 +69,23 @@ Bitbucket Server Webhook to Jenkins
     Skip SSL Certificate Validation  ---CHECK
     Omit Branch Name  --CHECK
 *****************************************************
+[root@itspuppet-cmt-01 rhel-7.6-prod]# cat config.sh 
+#!/bin/bash
+#export TEST_CASES_REPO='https://gitscm.cisco.com/scm/os/validate-os-image.git'
+#  Provide the branch name if the test cases needs to be pulled from any particular branch.
+export TEST_CASES_BRANCH='master'
+
+# Tenant Name. The tenant name of using this pipeline.
+export TENANT_NAME='ITS'
+
+# Image Name to be published on the artifactory
+export IMAGE_NAME="RHEL-7_6-prod"
+
+# Flag to control Servespec Tests ( 1: Disable, 0: Enable )
+export DISABLE_SERVERSPEC=1
+
+# Flag to contorl Openstack Image QA Tests ( 1: Disable, 0: Enable )
+export DISABLE_IMAGEQA=1
 *****************************************************
 
 ***********************************************************
