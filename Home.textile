@@ -43,7 +43,14 @@ IMAGE_NAME="rhel-75-prod"
 
 export DISABLE_SERVERSPEC=1
 export DISABLE_IMAGEQA=1
--------------------------------- 
+--------------------------------
+
+example,
+export TENANT_NAME='ITS'
+if you want to publish to ITS-TESTING, you can do so by updating the config.sh
+export TENANT_NAME='ITS-TESTING'
+so the image gets published under ITS-TESTING 
+=============================================================
 cd packer
  tempalte.jason
   \"profile\": \"it-datacenter-prod  ----- profile name 
